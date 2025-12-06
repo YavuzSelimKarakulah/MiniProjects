@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kayit Ol</title>
+</head>
+<body>
+    <h1>Lütfen Formu Eksiksiz Doldurun</h1>
+
+    <h2>Hesap Bilgileriniz</h2>
+    <table>
+        <tr>
+            <td>
+                <label for="username">Kullanıcı Adı:</label>
+            </td>
+            <td style="width: 50px;"></td>
+            <td>
+                <input type="text" id="username">
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <label for="email">E-posta:</label>
+            </td>
+            <td style="width: 50px;"></td>
+            <td>
+                <input type="email" id="email">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="password">Parola:</label>
+            </td>
+            <td style="width: 50px;"></td>
+            <td>
+                <input type="password" id="password">
+            </td>
+        </tr>
+    </table>
+    <h2>Kişisel Bilgiler</h2>
+    <table>
+        <tr>
+            <td>
+                <label for="ad">Adınız</label>
+            </td>
+            <td style="width: 50px;"></td>
+            <td>
+                <input type="text" id="ad" placeholder="Adınızı Giriniz">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="soyad">Soyadınız</label>
+            </td>
+            <td style="width: 50px;"></td>
+            <td>
+                <input type="text" id="soyad" placeholder="Soyadınızı Giriniz">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="sehir">Şehir:</label>
+            </td>
+            <td style="width: 50px;"></td>
+            <td>
+                <select id="sehir">
+                    <option value="istanbul">İstanbul</option>
+                    <option value="ankara">Ankara</option>
+                    <option value="izmir">İzmir</option>
+                    <option value="bursa">Bursa</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="sehir">Cinsiyet:</label>
+            </td>
+            <td style="width: 50px;"></td>
+            <td>
+                <input type="radio" name="cinsiyet" value="erkek">Erkek
+                <input type="radio" name="cinsiyet" value="kadin">Kadın
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="hobiler">Hobileriniz:</label>
+            </td>
+            <td style="width: 50px;"></td>
+            <td>
+                <input type="checkbox" name="hobiler" value="kitap">Kitap
+                <input type="checkbox" name="hobiler" value="müzik">Müzik
+                <input type="checkbox" name="hobiler" value="sinema">Sinema
+                <input type="checkbox" name="hobiler" value="spor">Spor
+            </td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td>
+                <button type="submit">Kaydet</button>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
